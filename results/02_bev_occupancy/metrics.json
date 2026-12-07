@@ -1,0 +1,79 @@
+{
+ "scene": "scene-0655",
+ "keyframes": 41,
+ "cell_m": 0.4,
+ "range_m": 40.0,
+ "obstacle_height_m": 0.5,
+ "found_if_occupied_share": 0.25,
+ "results": {
+  "now": {
+   "unknown_share": 0.6811140063332348,
+   "lidar_unknown_share": 0.8514420535506272,
+   "occupied_vs_lidar": {
+    "precision": 0.28893668972734143,
+    "recall": 0.8754109910756224,
+    "iou": 0.2775244299674267
+   },
+   "free_agreement_with_lidar": 0.7906349650243434,
+   "lidar_free_cells_called_occupied": 0.17750342262954247,
+   "parked_vehicles": {
+    "count": 807,
+    "found": 0.620817843866171,
+    "footprint_called_free": 0.03175262938446309,
+    "footprint_called_occupied": 0.3348049497014879
+   },
+   "moving_vehicles": {
+    "count": 72,
+    "found": 0.5277777777777778,
+    "footprint_called_free": 0.2965476771092249,
+    "footprint_called_occupied": 0.3198512945996804
+   }
+  },
+  "+-1 s": {
+   "unknown_share": 0.4974951089882269,
+   "lidar_unknown_share": 0.8514420535506272,
+   "occupied_vs_lidar": {
+    "precision": 0.2837342837342837,
+    "recall": 0.9375971211253783,
+    "iou": 0.2784754779313528
+   },
+   "free_agreement_with_lidar": 0.7094135255348392,
+   "lidar_free_cells_called_occupied": 0.2808697496245547,
+   "parked_vehicles": {
+    "count": 807,
+    "found": 0.9368029739776952,
+    "footprint_called_free": 0.033047852253534425,
+    "footprint_called_occupied": 0.6143108861269302
+   },
+   "moving_vehicles": {
+    "count": 72,
+    "found": 0.7777777777777778,
+    "footprint_called_free": 0.3227224549563188,
+    "footprint_called_occupied": 0.5344159077956445
+   }
+  },
+  "+-2 s": {
+   "unknown_share": 0.4182487682598393,
+   "lidar_unknown_share": 0.8514420535506272,
+   "occupied_vs_lidar": {
+    "precision": 0.29694665418811417,
+    "recall": 0.9463500111848483,
+    "iou": 0.29203051116556794
+   },
+   "free_agreement_with_lidar": 0.7028877080940619,
+   "lidar_free_cells_called_occupied": 0.2916837981561335,
+   "parked_vehicles": {
+    "count": 807,
+    "found": 0.9714993804213135,
+    "footprint_called_free": 0.03621194325560586,
+    "footprint_called_occupied": 0.6953757433278447
+   },
+   "moving_vehicles": {
+    "count": 72,
+    "found": 0.8055555555555556,
+    "footprint_called_free": 0.3287888698072897,
+    "footprint_called_occupied": 0.5909796248500546
+   }
+  }
+ }
+}

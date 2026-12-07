@@ -1,0 +1,10 @@
+torch==2.14.1
+gsplat==1.5.3
+numpy
+scipy
+pillow
+matplotlib
+imageio
+imageio-ffmpeg
+lpips
+plyfile

@@ -1,0 +1,60 @@
+{
+ "scene": "scene-0655",
+ "gaussians": 708248,
+ "train_steps": 10000,
+ "checkpoint_step": 9999,
+ "validation_psnr": 23.6231228967108,
+ "image_size": [
+  800,
+  450
+ ],
+ "held_out_images": 113,
+ "quality_held_out": {
+  "psnr": 24.240262346100852,
+  "ssim": 0.8076243506068677,
+  "lpips": 0.37857992920727856
+ },
+ "quality_per_camera": {
+  "CAM_FRONT_LEFT": {
+   "psnr": 23.780863632038244,
+   "ssim": 0.7863514956675077
+  },
+  "CAM_FRONT": {
+   "psnr": 26.2954073744694,
+   "ssim": 0.847151654958725
+  },
+  "CAM_FRONT_RIGHT": {
+   "psnr": 22.342923166049882,
+   "ssim": 0.7677860293123457
+  },
+  "CAM_BACK_RIGHT": {
+   "psnr": 22.5383608077382,
+   "ssim": 0.7727133631706238
+  },
+  "CAM_BACK": {
+   "psnr": 26.75437561168793,
+   "ssim": 0.8711087139029252
+  },
+  "CAM_BACK_LEFT": {
+   "psnr": 23.481693314071514,
+   "ssim": 0.795837339427736
+  }
+ },
+ "keyframe_images_for_depth": 17,
+ "depth_vs_lidar": {
+  "trained": {
+   "points": 57379,
+   "abs_rel": 0.24000890362874822,
+   "median_abs_m": 1.2407970260143344,
+   "within_1m": 0.44568570382892697,
+   "within_10pct": 0.45914010352219453
+  },
+  "start (Gaussians at LiDAR points)": {
+   "points": 57379,
+   "abs_rel": 0.3653862390921634,
+   "median_abs_m": 1.4606664117851764,
+   "within_1m": 0.41302567141288626,
+   "within_10pct": 0.38697084299133827
+  }
+ }
+}

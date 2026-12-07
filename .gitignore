@@ -1,0 +1,12 @@
+# Only the code, the results and the docs are published; data, trained runs and call notes stay local.
+/*
+!/code/
+!/results/
+!/README.md
+!/requirements.txt
+!/.gitignore
+__pycache__/
+*.pyc
+*.ply
+/code/make_demo.py
+/results/capture_settings/
