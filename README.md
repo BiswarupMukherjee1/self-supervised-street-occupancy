@@ -29,9 +29,13 @@ their folders:
 
 nuScenes v1.0-mini (Caesar et al., 2020), scene `scene-0655`: a 20 s drive in Boston along a parking lot, 163 m,
 110 annotated vehicles of which 9 move, and 7 pedestrians. 1,412 images from the 6 cameras at 12 Hz, used at
-800 x 450, and 41 LiDAR keyframe sweeps at 2 Hz. The dataset is not included here (see How to reproduce). Figures
-and videos in `results/` contain nuScenes images and renders of them, shown under the nuScenes terms of use
-(CC BY-NC-SA 4.0).
+800 x 450, and 41 LiDAR keyframe sweeps at 2 Hz. One instant (six images, one LiDAR sweep, their poses) is in
+`samples/keyframe_10/` for reference; the full dataset is not included (see How to reproduce).
+
+nuScenes is published by Motional under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/),
+for non-commercial use. The sample files are unchanged nuScenes files. The figures, videos and 3D files in
+`results/` are derived from nuScenes (renders, reconstructions, maps) and are shared under the same licence.
+This work is not endorsed by Motional.
 
 ## 00 Pose check
 
@@ -86,6 +90,11 @@ Videos: [`replay.mp4`](results/01_street_splat/replay.mp4), the front camera thr
 rendered depth); [`drone.mp4`](results/01_street_splat/drone.mp4), a virtual camera 3 m above and 8 m behind the
 car, a viewpoint no camera had. Parts no camera saw, such as the tops of cars, are smeared.
 
+3D file: [`scene.ply`](results/01_street_splat/scene.ply) (14 MB), the trained Gaussians cropped to the street
+(30 m on each side of the drive, up to 8 m high; 208,674 of 708,248 Gaussians, base colour only). It opens in a
+splat viewer such as SuperSplat (https://superspl.at/editor, drag the file onto the page; it stays on your
+computer). The full checkpoint (167 MB) is above GitHub's file size limit and is not included.
+
 ## 02 Free, occupied and unknown space around the car
 
 **Method** (`streetsplat/occupancy.py`, `experiments/02_bev_occupancy/run.py`)
@@ -117,7 +126,9 @@ empty that the map calls occupied.
 | occupied cells vs LiDAR: recall / precision | 0.88 / 0.29 | 0.94 / 0.28 | 0.95 / 0.30 |
 
 For comparison, one LiDAR sweep observes 15 % of the map (85 % unknown). Numbers in
-`results/02_bev_occupancy/metrics.json`; the whole drive in [`bev.mp4`](results/02_bev_occupancy/bev.mp4).
+`results/02_bev_occupancy/metrics.json`; the whole drive in [`bev.mp4`](results/02_bev_occupancy/bev.mp4);
+the occupied cells of keyframe 20 (cameras of +-2 s) in 3D, coloured by height, in
+[`occupancy_3d.ply`](results/02_bev_occupancy/occupancy_3d.ply), for the same viewer.
 
 What the table shows:
 
@@ -178,7 +189,8 @@ code/
     00_pose_check/run.py
     01_street_splat/train.py, evaluate.py
     02_bev_occupancy/run.py
-results/             figures, videos and metrics.json of each experiment
+results/             figures, videos, 3D files and metrics.json of each experiment
+samples/keyframe_10/ six camera images, one LiDAR sweep and their poses, for reference
 ```
 
 The carving step is the same idea as the free-space check in my

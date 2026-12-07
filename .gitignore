@@ -1,12 +1,15 @@
-# Only the code, the results and the docs are published; data, trained runs and call notes stay local.
+# Published: code, results, samples and docs. Data, trained runs and notes stay local.
 /*
 !/code/
 !/results/
+!/samples/
 !/README.md
 !/requirements.txt
 !/.gitignore
 __pycache__/
 *.pyc
 *.ply
+!/results/01_street_splat/scene.ply
+!/results/02_bev_occupancy/occupancy_3d.ply
 /code/make_demo.py
 /results/capture_settings/
